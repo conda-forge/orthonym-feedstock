@@ -1,6 +1,6 @@
 context:
   name: orthonym
-  version: "1.1.0"
+  version: "1.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: ea25f2928c587835fda4e6a970f6ba1c2cf11a35a1af7f5c9caa01798b3e3252
+  sha256: 8133412ac0fe5f1e884379fad8a49116582a1354a490c8614c562b0a9f6afe32
 
 build:
   number: 0
